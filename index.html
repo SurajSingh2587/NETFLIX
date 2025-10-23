@@ -1,0 +1,281 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Netflix Clone</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-left">
+                <div class="logo">NETFLIX</div>
+                <ul class="nav-menu">
+                    <li><a href="#" class="active">Home</a></li>
+                    <li><a href="#">TV Shows</a></li>
+                    <li><a href="#">Movies</a></li>
+                    <li><a href="#">New & Popular</a></li>
+                    <li><a href="#">My List</a></li>
+                </ul>
+            </div>
+            <div class="nav-right">
+                <svg class="search-icon" fill="white" width="24" height="24" viewBox="0 0 24 24">
+                    <path d="M15.5 14h-.79l-.28-.27A6.471 6.471 0 0 0 16 9.5 6.5 6.5 0 1 0 9.5 16c1.61 0 3.09-.59 4.23-1.57l.27.28v.79l5 4.99L20.49 19l-4.99-5zm-6 0C7.01 14 5 11.99 5 9.5S7.01 5 9.5 5 14 7.01 14 9.5 11.99 14 9.5 14z"/>
+                </svg>
+                <div class="notification">
+                    <svg fill="white" width="24" height="24" viewBox="0 0 24 24">
+                        <path d="M12 22c1.1 0 2-.9 2-2h-4c0 1.1.89 2 2 2zm6-6v-5c0-3.07-1.64-5.64-4.5-6.32V4c0-.83-.67-1.5-1.5-1.5s-1.5.67-1.5 1.5v.68C7.63 5.36 6 7.92 6 11v5l-2 2v1h16v-1l-2-2z"/>
+                    </svg>
+                    <span class="notification-badge">3</span>
+                </div>
+                <div class="profile">
+                    <img src="https://upload.wikimedia.org/wikipedia/commons/0/0b/Netflix-avatar.png" alt="Profile">
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <div class="hero">
+        <div class="hero-content">
+            <h1 class="hero-title">STRANGER THINGS</h1>
+            <div class="hero-info">
+                <span class="match">98% Match</span>
+                <span class="year">2024</span>
+                <span class="seasons">4 Seasons</span>
+                <span class="hd">HD</span>
+            </div>
+            <p class="hero-description">
+                When a young boy disappears, his mother, a police chief and his friends must confront terrifying supernatural forces in order to get him back.
+            </p>
+            <div class="hero-buttons">
+                <button class="btn btn-play">
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="black">
+                        <path d="M8 5v14l11-7z"/>
+                    </svg>
+                    Play
+                </button>
+                <button class="btn btn-info">
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="white">
+                        <path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm1 15h-2v-6h2v6zm0-8h-2V7h2v2z"/>
+                    </svg>
+                    More Info
+                </button>
+            </div>
+        </div>
+        <div class="hero-fade"></div>
+    </div>
+
+    <!-- Movie Sections -->
+    <div class="content">
+        <!-- Trending Now -->
+        <section class="movie-section">
+            <h2 class="section-title">Trending Now</h2>
+            <div class="movie-row">
+                <div class="movie-card" onclick="openModal(this)">
+                    <img src="https://picsum.photos/300/170?random=1" alt="Movie">
+                    <div class="movie-info">
+                        <h4>Action Movie</h4>
+                        <p>2024 • 2h 15m</p>
+                    </div>
+                </div>
+                <div class="movie-card" onclick="openModal(this)">
+                    <img src="https://picsum.photos/300/170?random=2" alt="Movie">
+                    <div class="movie-info">
+                        <h4>Thriller Series</h4>
+                        <p>2024 • 3 Seasons</p>
+                    </div>
+                </div>
+                <div class="movie-card" onclick="openModal(this)">
+                    <img src="https://picsum.photos/300/170?random=3" alt="Movie">
+                    <div class="movie-info">
+                        <h4>Comedy Special</h4>
+                        <p>2024 • 1h 30m</p>
+                    </div>
+                </div>
+                <div class="movie-card" onclick="openModal(this)">
+                    <img src="https://picsum.photos/300/170?random=4" alt="Movie">
+                    <div class="movie-info">
+                        <h4>Drama Series</h4>
+                        <p>2023 • 2 Seasons</p>
+                    </div>
+                </div>
+                <div class="movie-card" onclick="openModal(this)">
+                    <img src="https://picsum.photos/300/170?random=5" alt="Movie">
+                    <div class="movie-info">
+                        <h4>Documentary</h4>
+                        <p>2024 • 1h 45m</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Continue Watching -->
+        <section class="movie-section">
+            <h2 class="section-title">Continue Watching</h2>
+            <div class="movie-row">
+                <div class="movie-card with-progress" onclick="openModal(this)">
+                    <img src="https://picsum.photos/300/170?random=6" alt="Movie">
+                    <div class="progress-bar">
+                        <div class="progress" style="width: 65%"></div>
+                    </div>
+                    <div class="movie-info">
+                        <h4>Mystery Show</h4>
+                        <p>S2:E5 • 35m left</p>
+                    </div>
+                </div>
+                <div class="movie-card with-progress" onclick="openModal(this)">
+                    <img src="https://picsum.photos/300/170?random=7" alt="Movie">
+                    <div class="progress-bar">
+                        <div class="progress" style="width: 30%"></div>
+                    </div>
+                    <div class="movie-info">
+                        <h4>Sci-Fi Adventure</h4>
+                        <p>1h 20m left</p>
+                    </div>
+                </div>
+                <div class="movie-card with-progress" onclick="openModal(this)">
+                    <img src="https://picsum.photos/300/170?random=8" alt="Movie">
+                    <div class="progress-bar">
+                        <div class="progress" style="width: 85%"></div>
+                    </div>
+                    <div class="movie-info">
+                        <h4>Romance Film</h4>
+                        <p>15m left</p>
+                    </div>
+                </div>
+                <div class="movie-card" onclick="openModal(this)">
+                    <img src="https://picsum.photos/300/170?random=9" alt="Movie">
+                    <div class="movie-info">
+                        <h4>Horror Series</h4>
+                        <p>2024 • 1 Season</p>
+                    </div>
+                </div>
+                <div class="movie-card" onclick="openModal(this)">
+                    <img src="https://picsum.photos/300/170?random=10" alt="Movie">
+                    <div class="movie-info">
+                        <h4>Animation</h4>
+                        <p>2024 • 1h 35m</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Netflix Originals -->
+        <section class="movie-section">
+            <h2 class="section-title">Netflix Originals</h2>
+            <div class="movie-row originals">
+                <div class="movie-card tall" onclick="openModal(this)">
+                    <img src="https://picsum.photos/200/300?random=11" alt="Movie">
+                </div>
+                <div class="movie-card tall" onclick="openModal(this)">
+                    <img src="https://picsum.photos/200/300?random=12" alt="Movie">
+                </div>
+                <div class="movie-card tall" onclick="openModal(this)">
+                    <img src="https://picsum.photos/200/300?random=13" alt="Movie">
+                </div>
+                <div class="movie-card tall" onclick="openModal(this)">
+                    <img src="https://picsum.photos/200/300?random=14" alt="Movie">
+                </div>
+                <div class="movie-card tall" onclick="openModal(this)">
+                    <img src="https://picsum.photos/200/300?random=15" alt="Movie">
+                </div>
+                <div class="movie-card tall" onclick="openModal(this)">
+                    <img src="https://picsum.photos/200/300?random=16" alt="Movie">
+                </div>
+            </div>
+        </section>
+
+        <!-- Top 10 -->
+        <section class="movie-section">
+            <h2 class="section-title">Top 10 in Your Country</h2>
+            <div class="movie-row">
+                <div class="movie-card" onclick="openModal(this)">
+                    <div class="rank-badge">1</div>
+                    <img src="https://picsum.photos/300/170?random=17" alt="Movie">
+                    <div class="movie-info">
+                        <h4>Top Movie #1</h4>
+                        <p>New Episodes</p>
+                    </div>
+                </div>
+                <div class="movie-card" onclick="openModal(this)">
+                    <div class="rank-badge">2</div>
+                    <img src="https://picsum.photos/300/170?random=18" alt="Movie">
+                    <div class="movie-info">
+                        <h4>Top Movie #2</h4>
+                        <p>Trending</p>
+                    </div>
+                </div>
+                <div class="movie-card" onclick="openModal(this)">
+                    <div class="rank-badge">3</div>
+                    <img src="https://picsum.photos/300/170?random=19" alt="Movie">
+                    <div class="movie-info">
+                        <h4>Top Movie #3</h4>
+                        <p>Most Watched</p>
+                    </div>
+                </div>
+                <div class="movie-card" onclick="openModal(this)">
+                    <div class="rank-badge">4</div>
+                    <img src="https://picsum.photos/300/170?random=20" alt="Movie">
+                    <div class="movie-info">
+                        <h4>Top Movie #4</h4>
+                        <p>New Release</p>
+                    </div>
+                </div>
+                <div class="movie-card" onclick="openModal(this)">
+                    <div class="rank-badge">5</div>
+                    <img src="https://picsum.photos/300/170?random=21" alt="Movie">
+                    <div class="movie-info">
+                        <h4>Top Movie #5</h4>
+                        <p>Popular</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </div>
+
+    <!-- Modal -->
+    <div id="modal" class="modal">
+        <div class="modal-content">
+            <span class="close" onclick="closeModal()">&times;</span>
+            <div class="modal-body">
+                <img id="modal-img" src="" alt="Movie">
+                <div class="modal-info">
+                    <h2 id="modal-title">Movie Title</h2>
+                    <div class="modal-meta">
+                        <span class="match">98% Match</span>
+                        <span>2024</span>
+                        <span>2h 30m</span>
+                        <span>HD</span>
+                    </div>
+                    <p class="modal-description">
+                        This is a detailed description of the movie or show. It provides more information about the plot, characters, and what viewers can expect.
+                    </p>
+                    <div class="modal-buttons">
+                        <button class="btn btn-play">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="black">
+                                <path d="M8 5v14l11-7z"/>
+                            </svg>
+                            Play
+                        </button>
+                        <button class="btn-icon">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="white">
+                                <path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/>
+                            </svg>
+                        </button>
+                        <button class="btn-icon">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="white">
+                                <path d="M19 13h-6v6h-2v-6H5v-2h6V5h2v6h6v2z"/>
+                            </svg>
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
